@@ -1,0 +1,8 @@
+[package]
+name = "ara1415"
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+description = "Lunar Landing Atlas: crewed and robotic lunar landing sites, local-first, trilingual EN/PT/ES."
+
+[dependencies]
